@@ -1,0 +1,12 @@
+@import "tailwindcss"; /* Load Tailwind CSS */
+
+* {
+  box-sizing: border-box; /* Include padding and border in element size */
+}
+
+body {
+  margin: 0; /* Remove default browser margin */
+  background: #171719; /* Dark background */
+  color: #ffffff; /* White text */
+  font-family: Inter, sans-serif; /* Set font */
+}
